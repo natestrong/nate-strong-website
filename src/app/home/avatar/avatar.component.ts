@@ -10,10 +10,10 @@ import {IconDefinition} from "@fortawesome/free-brands-svg-icons";
         <img src="assets/me.jpeg" alt="a picture of me">
         <span>
           <span>Hello, friends!</span>
-          <span><br>I'm Nathan Strong, the Series Pipeline Supervisor at Sony Pictures Animation.</span>
+          <span><br>I'm Nathan Strong, a Creative Technologist at Apple.</span>
 
           <div *ngIf="showMoreInfo">
-            <p>Formerly a Software Engineer at IBM and a Creative Specialist at Foundry, I blend software engineering with visual effects artistry. This is my personal blog where I share my explorations and insights.</p>
+            <p>Formerly Pipeline Supervisor for animated TV shows at Sony Pictures Animation and a Software Engineer at IBM, I blend software engineering with visual effects artistry. This is my personal blog where I share my explorations and insights.</p>
             <p>Here's what's currently capturing my imagination:</p>
             <ul>
               <li>Universal Scene Description (USD)</li>
