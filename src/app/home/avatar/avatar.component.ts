@@ -13,7 +13,7 @@ import {IconDefinition} from "@fortawesome/free-brands-svg-icons";
           <span><br>I'm Nathan Strong, a Creative Technologist at Apple.</span>
 
           <div *ngIf="showMoreInfo">
-            <p>Formerly Pipeline Supervisor for animated TV shows at Sony Pictures Animation and a Software Engineer at IBM, I blend software engineering with visual effects artistry. This is my personal blog where I share my explorations and insights.</p>
+            <p>Formerly Pipeline Supervisor for animated TV shows at Sony Pictures Animation, a Creative Technologist at Foundry, and a Software Engineer at IBM, I blend software engineering with visual effects artistry. This is my personal blog where I share my explorations and insights.</p>
             <p>Here's what's currently capturing my imagination:</p>
             <ul>
               <li>Universal Scene Description (USD)</li>
